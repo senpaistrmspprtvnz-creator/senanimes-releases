@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.11",
-  "minVersionCode": 14,
-  "apkUrl": "https://github.com/senpaistrmspprtvnz-creator/senanimes-releases/releases/download/v1.11/senanimes-1.11.apk",
-  "notes": "Nouveau design. Flair télécharge tes prochains épisodes tout seul. L'épisode suivant se lance automatiquement. Lecture contrôlable depuis l'écran verrouillé. Suis tes animés et sois prévenu des nouveaux épisodes. Mot de passe oublié."
+  "versionCode": 15,
+  "versionName": "1.12",
+  "minVersionCode": 15,
+  "apkUrl": "https://github.com/senpaistrmspprtvnz-creator/senanimes-releases/releases/download/v1.12/senanimes-1.12.apk",
+  "notes": "Nouveau : envoie l'app à tes potes depuis Compte, ils l'installent sans internet (Xender, Bluetooth, WhatsApp, Telegram…). L'app se met à jour toute seule en arrière-plan. Corrigé : la lecture qui se mettait en pause toute seule."
 }
