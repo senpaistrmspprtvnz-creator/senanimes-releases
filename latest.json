@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.12",
-  "minVersionCode": 15,
-  "apkUrl": "https://github.com/senpaistrmspprtvnz-creator/senanimes-releases/releases/download/v1.12/senanimes-1.12.apk",
-  "notes": "Nouveau : envoie l'app à tes potes depuis Compte, ils l'installent sans internet (Xender, Bluetooth, WhatsApp, Telegram…). L'app se met à jour toute seule en arrière-plan. Corrigé : la lecture qui se mettait en pause toute seule."
+  "versionCode": 16,
+  "versionName": "1.13",
+  "minVersionCode": 16,
+  "apkUrl": "https://github.com/senpaistrmspprtvnz-creator/senanimes-releases/releases/download/v1.13/senanimes-1.13.apk",
+  "notes": "Nouveau : la page des pubs change de look, et tu choisis ton style dans Compte > Page des pubs. Premium : ton abonnement reste actif sans internet, jusqu'à 30 jours. L'app passe sur senanimes.tv, avec une adresse de secours si le site ne répond pas."
 }
